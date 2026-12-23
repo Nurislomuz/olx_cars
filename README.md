@@ -68,7 +68,6 @@ AVERAGE_KM = AVERAGE(c1[mileage_km])
 ## Limitations
 
 - Prices are asking prices from listings, not final sale prices.
-- Some mileage values look unreliable (for example, exactly 1,000,000 km).
 
 ## Next steps
 
