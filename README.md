@@ -4,7 +4,7 @@ An interactive Power BI dashboard exploring 62,000+ used car listings from OLX U
 
 ## Dashboard overview
 
-![Full dashboard](screenshots/)
+![Full dashboard](screenshots/dashboard.png)
 
 ## Key figures
 
