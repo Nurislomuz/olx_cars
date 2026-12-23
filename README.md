@@ -47,7 +47,7 @@ Tashkent has about 52% of all listings, followed by Samarkand (10%) and Bukhara 
 
 ## Filters
 
-Use the slicers to filter the dashboard by fuel type and transmission.
+Use the slicers to filter the dashboard by fuel type and transmission. KPI cards show rounded values (for example, 9K for the $8,500 median price).
 
 ## Dataset
 
@@ -68,6 +68,7 @@ AVERAGE_KM = AVERAGE(c1[mileage_km])
 ## Limitations
 
 - Prices are asking prices from listings, not final sale prices.
+- Some mileage values look unreliable (for example, exactly 1,000,000 km).
 
 ## Next steps
 
